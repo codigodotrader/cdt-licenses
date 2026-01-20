@@ -1,0 +1,14 @@
+{
+  "CDT-0119543": {
+    "cliente": "teste2",
+    "validade": "2026-02-18",
+    "id_conta": "TESTE123",
+    "status": "ativa"
+  },
+  "DEMO": {
+    "cliente": "Modo Demonstração",
+    "validade": "2026-12-31",
+    "id_conta": "",
+    "status": "demo"
+  }
+}
